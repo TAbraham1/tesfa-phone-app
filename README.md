@@ -1,6 +1,6 @@
 # Tesfa Phone
 
-**A free, voice-first phone for blind people.** Tesfa Phone turns an ordinary Android phone into a phone a blind person can use on their own, with **taps, simple gestures and their voice**. It replaces the home screen and the phone app, speaks everything out loud, and needs a sighted helper only once, for setup.
+**A free, voice-first phone for blind people.** Tesfa Phone turns an ordinary Android phone into a phone a blind person can use on their own, with **taps, simple gestures and their voice**. It replaces the home screen and the phone app, speaks when it matters and beeps the rest, and needs a sighted helper only once, for setup.
 
 [**⬇ Download the latest APK**](https://github.com/TAbraham1/tesfa-phone-app/releases/latest/download/TesfaPhone.apk) · [User guide](docs/USER_GUIDE.md) · [Report a problem or idea](https://github.com/TAbraham1/tesfa-phone-app/issues)
 
@@ -17,6 +17,8 @@ The whole screen is one big button. There is nothing to find.
 | **Two fingers, tap twice** | Helper setup (for a sighted helper) |
 
 **Calls** get Tesfa's own call screen: the whole screen is a green **Answer** button with a red **Decline** strip at the bottom. During a call, the top turns the speaker on or off and the bottom hangs up. Tesfa says who is calling. This works for normal calls and for WhatsApp and Messenger calls.
+
+**Beeps instead of talk.** Repeated actions use a short sound code (with matching buzzes) instead of sentences: one high beep means listening, rising beeps mean done, falling beeps mean cancelled, two quick beeps mean "tap twice to confirm", three falling beeps mean the call ended. Tesfa says the full sentences only the first few times. See "The sound code" in the [user guide](docs/USER_GUIDE.md#the-sound-code).
 
 ## What you can say
 

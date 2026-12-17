@@ -34,9 +34,25 @@ I built this phone for him, and for everyone like him, so that they can call, me
 | **Draw a number** 1 to 9 with one finger | Speed dial (see A3). |
 | **Hold volume down** (about one second) | Talk to Tesfa from anywhere. During a call, it hangs up. |
 
-You feel a short buzz when Tesfa takes your tap. When Tesfa has heard you, you hear a second, lower tone.
+You feel a short buzz when Tesfa takes your tap.
 
-The phone answers out loud. If it asks you a question, it listens again by itself, so you just answer.
+#### The sound code
+
+Tesfa uses a few short sounds instead of talking, so you are not tired by the same sentences again and again. Every sound also comes with a buzz you can feel.
+
+| Sound | Buzz | It means |
+|---|---|---|
+| One **high** beep | one short buzz | **Listening.** Say what you want now. |
+| One **low** beep | one tiny buzz | **Heard you.** Tesfa is thinking. |
+| Two beeps going **up** (low, high) | one long buzz | **Done.** Calling, answered, or speaker on. |
+| Two beeps going **down** (high, low) | two short buzzes | **Cancelled**, or speaker off. |
+| Two **quick high** beeps | two quick buzzes | **Please confirm.** Tap twice for yes, tap once for no. |
+| Three beeps going **down** | one long buzz | **Call ended.** |
+| Three **low** beeps | three buzzes | **Something went wrong.** Tap and try again. |
+
+The first few times, Tesfa also says the words. After that it only beeps. To hear words, tap twice for the menu, or say **"Repeat"**.
+
+The phone answers questions out loud. If it asks you a question, it listens again by itself, so you just answer.
 To stop anything, say **"Cancel"** or **"Stop"**. To hear the last sentence again, say **"Repeat"**.
 
 ### A2. Where the buttons are
@@ -49,21 +65,21 @@ To stop anything, say **"Cancel"** or **"Stop"**. To hear the last sentence agai
 
 | Say | What happens |
 |---|---|
-| "Call Sara" | "Calling Sara," then it rings Sara. |
+| "Call Sara" | Beeps "done", says "Sara", then it rings Sara. |
 | "Call zero nine one one, two three four, five six seven" | Calls that number. Say the digits one by one. |
 | "Call" | The phone asks "Who do you want to call?" Say the name. |
 
-If the phone cannot find the name, it says so. Say the name again, or say the number. If a name only **sounds** like one of your contacts, Tesfa asks: "Call Almaz? Tap twice to call. Tap once to cancel."
+If the phone cannot find the name, it says so. Say the name again, or say the number. If a name only **sounds** like one of your contacts, you hear the **confirm** beeps and the name, for example "Almaz?". **Tap twice** to call, **tap once** to cancel. (The first few times Tesfa says the whole sentence.)
 
-**Speed dial:** say **"Call 3"**, or **draw a 3** with one finger anywhere on the screen, a few centimetres tall. Tesfa says the number and the name. **Tap twice** to call, or **tap once** to cancel. Your helper chooses who is on numbers 1 to 9.
+**Speed dial:** say **"Call 3"**, or **draw a 3** with one finger anywhere on the screen, a few centimetres tall. You hear the **confirm** beeps, then the number and the name. **Tap twice** to call, or **tap once** to cancel. Your helper chooses who is on numbers 1 to 9.
 
-**When the phone rings,** Tesfa says who is calling, for example "Call from Ben." The whole screen becomes one big **Answer** button.
-- **Tap anywhere** (the top two thirds of the screen) to answer.
+**When the phone rings,** Tesfa says who is calling **once**, for example "Ben calling." The ringtone keeps ringing. The whole screen becomes one big **Answer** button.
+- **Tap anywhere** (the top two thirds of the screen) to answer. You hear the **done** beeps.
 - **Tap the very bottom** of the screen to decline.
 
-**During a call:** tap the **top** of the screen to turn the speaker on or off. Tap the **bottom** of the screen, or **hold volume down**, to hang up. The phone says "Call ended."
+**During a call:** tap the **top** of the screen to turn the speaker on (beeps go up) or off (beeps go down). Tap the **bottom** of the screen, or **hold volume down**, to hang up. You hear the **call ended** beeps.
 
-**WhatsApp and Messenger calls** come in the same way, on the same screen.
+**WhatsApp and Messenger calls** come in the same way, on the same screen. After you answer a Messenger call, Tesfa brings its own call screen back, so the bottom of the screen still hangs up.
 
 **Missed calls:** say **"Who called"**. The phone reads your last missed calls. Then say **"Call back"** to call the last person.
 
