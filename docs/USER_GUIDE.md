@@ -212,25 +212,31 @@ Be careful: saying "help me" starts the emergency call straight away. To just he
 
 ### B3. Helper setup (once)
 
-Tesfa Phone opens **Helper setup** the first time. At the top, a **checklist** shows a green ✓ for each step that is done and a red ✗ for each step still to do.
+Tesfa Phone opens **Helper setup** the first time. It is a list of buttons in two groups, **Setup** and **Tools**. Each button shows its state: a **green** bar and ✓ means done, **red** and ✗ means still to do, **grey** means optional or just information. The short line under each name says what is set.
 
-1. **Permissions** – tap **Allow permissions** and choose **Allow** on every question. If something is greyed out ("Restricted setting", Android 13 and newer), tap **Allow restricted settings**, then **⋮** (top right) → **Allow restricted settings**, and go back.
-2. **Volume keys** – tap **Open Accessibility**, open **Tesfa Phone volume keys** (maybe under "Downloaded apps") and turn it **On**.
-3. **Phone app** – tap **Choose phone app** and pick **Tesfa Phone**. If a list of default apps opens instead, pick it under **Phone**. Tesfa then shows its own big call screen for every call.
-4. **Home screen** – tap **Choose home app** and pick **Tesfa Phone**.
+**Setup**
 
-When all four lines have a ✓, fill in the rest:
+1. **Permissions** – tap it and choose **Allow** on every question.
+2. **Allow restricted settings** – only needed if something is greyed out (Android 13 and newer). Tap it, then **⋮** (top right) → **Allow restricted settings**, and go back.
+3. **Volume keys** – opens Accessibility. Open **Tesfa Phone volume keys** (maybe under "Downloaded apps") and turn it **On**.
+4. **Phone app** – pick **Tesfa Phone**. If a list of default apps opens instead, pick it under **Phone**. Tesfa then shows its own big call screen for every call.
+5. **Home screen** – pick **Tesfa Phone**.
+6. **Emergency contact** – opens its own page. Tap **Choose from contacts**, type the first letters of the name (for example `ab te` finds "Abraham Tesfa") and tap the number. A person with several numbers has one line per number, marked Mobile, Home, Work and so on. You can also type a name and number by hand.
+7. **Speed dial** – opens a page with the numbers 1 to 9. Tap a number and choose a person the same way. To empty a number, tap it and choose **Remove**.
+8. **WhatsApp and Messenger calling** – turn on notification access, so Tesfa can answer those calls, and choose who should always be called on WhatsApp. See [WhatsApp and Messenger](WHATSAPP_AND_CLEANUP.md).
+9. **Name and language** – the user's name (used in greetings) and the language (empty = the phone's language).
+10. **Speaking speed** – move the slider and tap **Test voice**.
+11. **Voice options** – enhanced voice, and **Download offline English** for voice commands without internet.
+12. **My library** – audio folders on the phone (see below).
+13. **Online listening** – holy book, news and radio (see below).
 
-- **About the user** – name, emergency contact, language (empty = the phone's language), speaking speed. Tap **Test voice** to hear it.
-- **Speed dial** – tap a number and choose a person.
-- **WhatsApp and Messenger** – tap **Open** and turn on notification access, so Tesfa can answer those calls. Choose who should always be called on WhatsApp. See [WhatsApp and Messenger](WHATSAPP_AND_CLEANUP.md).
-- **Voice without internet** – tap **Download offline English**.
+**Tools**: **Audio test** (microphone and voice check), **Leave Tesfa**, and **Problem report**.
 
-Tap **Save and finish**. The phone greets the user.
+Each page has **‹ Helper setup** at the top and **Done** at the bottom; what you typed is kept. When you are finished, tap **Done, back to Tesfa**. The phone greets the user.
 
 ### B3a. My library – adding the Bible, books and music
 
-In Helper setup, under **My library**:
+In Helper setup, tap **My library**:
 
 1. Put the audio on the phone, its memory card or a USB stick (USB-C or OTG). MP3 is best.
 2. Tap **Add a folder**, open the folder that holds everything (for a Bible, the folder that contains the Old and New Testament folders), and tap **Use this folder** → **Allow**.
@@ -240,7 +246,7 @@ In Helper setup, under **My library**:
 
 **How a Bible should be laid out** so that "Read John chapter 3" finds the right file: one folder per book, with the chapter number as the last number in each file name, for example `1 old testament/1-Genesis/039 - Genesis - 39.mp3` and `2 new testament/4-John/003 - John - 3.mp3`. Also fine: Faith Comes By Hearing downloads (`B04___03_John…mp3`), or all 1189 chapters in Bible order in one folder.
 
-**Online listening:**
+**Online listening** (its own button in Helper setup):
 - **Holy book**: Bible, Quran or None. This is what "my holy book" means.
 - **Bible language online**: for example `amh`, `tir` or `eng`. Only used when a chapter is not in the library.
 - **Bible Brain key**: optional and free. It adds many languages online.
@@ -262,14 +268,14 @@ In Helper setup, under **My library**:
 
 **Tap twice with two fingers** anywhere on the Tesfa screen, or long-press the small grey text at the bottom.
 
-**Leaving Tesfa.** In Helper setup, under **Leave Tesfa**:
+**Leaving Tesfa.** In Helper setup, under Tools, tap **Leave Tesfa**:
 - **Open the normal home screen** opens the phone's usual home screen once; pressing Home brings Tesfa back. Some phones (such as Xiaomi) will not open their own home screen while Tesfa is the home app; then Android's home app choice opens instead.
 - **Open Android settings** opens the phone's Settings.
 - **Change the home app** switches launchers for good.
 
 Tesfa never switches screens by itself, so it cannot get stuck going back and forth.
 
-**Problem report.** If something does not work, open Helper setup, tap **Copy problem report** and send it with a short description (for example as a [GitHub issue](https://github.com/TAbraham1/tesfa-phone-app/issues)).
+**Problem report.** If something does not work, open Helper setup, tap **Problem report** (under Tools), then **Copy problem report** and send it with a short description (for example as a [GitHub issue](https://github.com/TAbraham1/tesfa-phone-app/issues)).
 
 ### B6. Test before you hand over the phone
 

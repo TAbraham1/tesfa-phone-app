@@ -41,14 +41,14 @@ The whole screen is one big button. There is nothing to find.
 ## Set up a phone (a sighted helper, about 10 minutes)
 
 1. On the phone, open the [download link](https://github.com/TAbraham1/tesfa-phone-app/releases/latest/download/TesfaPhone.apk), open the file and allow **Install unknown apps** when asked.
-2. Open Tesfa Phone. **Helper setup** opens with a checklist. Do the four steps until every line has a green tick:
+2. Open Tesfa Phone. **Helper setup** opens with a list of buttons. Red means still to do, green means done. Make these four green:
    1. **Permissions**: allow everything.
    2. **Volume keys**: turn on *Tesfa Phone volume keys* in Accessibility.
    3. **Phone app**: choose Tesfa Phone.
    4. **Home screen**: choose Tesfa Phone.
-3. Enter the user's name and an emergency contact, set up speed dial, and tap **Save and finish**.
+3. Tap **Emergency contact** and **Speed dial** to choose people from the contacts, set the user's name, and tap **Done, back to Tesfa**.
 
-If a setting is greyed out (Android 13 and newer), use **Allow restricted settings** in step 1. Full instructions: [User guide, part B](docs/USER_GUIDE.md#part-b--for-the-helper).
+If a setting is greyed out (Android 13 and newer), tap **Allow restricted settings** in Helper setup. Full instructions: [User guide, part B](docs/USER_GUIDE.md#part-b--for-the-helper).
 
 **To leave Tesfa** (for the helper): two fingers, tap twice → Helper setup → **Leave Tesfa**. Home always brings Tesfa back, and Tesfa never switches screens by itself.
 
@@ -56,7 +56,7 @@ If a setting is greyed out (Android 13 and newer), use **Allow restricted settin
 
 ## Feedback and ideas
 
-Found a problem, or have an idea? [Open an issue](https://github.com/TAbraham1/tesfa-phone-app/issues). If something goes wrong on a phone, open Helper setup, tap **Copy problem report** and paste it into the issue.
+Found a problem, or have an idea? [Open an issue](https://github.com/TAbraham1/tesfa-phone-app/issues). If something goes wrong on a phone, open Helper setup → **Problem report** → **Copy problem report** and paste it into the issue.
 
 ## Dedication
 
