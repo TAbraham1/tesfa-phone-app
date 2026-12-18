@@ -148,7 +148,9 @@ Questions work best for people, places, illnesses, history and things. The phone
 
 | Say | What happens |
 |---|---|
-| "My library" | Reads what is on the phone: Bible, books, music. Say the one you want, then a number or a name. |
+| "My library" | Walks through what is on the phone, one choice at a time (see below). |
+| "Continue my library" | Goes straight back to what you listened to last in the library, where you stopped. |
+| "Play" and a path, such as "Play Mezmur Teddy Afro" or "Play stories chapter 3" | Finds that file by the names of its folders and the file, and plays from there. |
 | "Read John chapter 3" or "Bible, Psalm 23" | Plays that chapter, then goes on to the next ones. |
 | "Play the Tigrinya Bible" | Plays that Bible from where you stopped. |
 | "Play my book" / "Play music" | Carries on with your book, or plays your music. |
@@ -157,7 +159,13 @@ Questions work best for people, places, illnesses, history and things. The phone
 | "Play the radio" (and a station name) | A radio station. |
 | "Play the Quran" / "Surah Yasin" | The Quran, if your helper set it up. |
 
-**While something plays**, tap the screen (or hold volume down). It stops so you can speak. Then say:
+**Walking through the library.** After "My library", Tesfa reads the folders one at a time and waits a moment after each one.
+- **Tap twice** to choose the one you just heard. A folder opens and Tesfa reads what is inside it. A file starts playing, and the files after it play next.
+- **Swipe right** for the next choice, **swipe left** for the one before.
+- The first choice is **Continue …** (where you stopped last) or, inside a folder, **Play all of …**. The last choice in a folder is **Back to …**.
+- Or tap once and say a number, a name, "back", "repeat" or "where am I".
+
+**While something plays**, swipe right for the next part and left for the one before. Or tap the screen (or hold volume down). It stops so you can speak. Then say:
 
 | Say | What happens |
 |---|---|
@@ -169,7 +177,7 @@ Questions work best for people, places, illnesses, history and things. The phone
 | "Start the chapter again" | Starts the chapter again. |
 | "Go to Psalms" or "Go to John chapter 3" | Jumps there. |
 | "Go back a little" / "Forward" | 30 seconds back or ahead. |
-| "What is playing" | Says what you are listening to. |
+| "What is playing" or "Where am I" | Says what you are listening to, which part of which folder, and how many minutes in. |
 
 If you say something else, such as "What time is it", the phone answers and then carries on playing by itself. When the phone rings, playing stops, and starts again after the call.
 
