@@ -28,7 +28,7 @@ The whole screen is one big button. There is nothing to find.
 | "WhatsApp call Ben" | Calls on WhatsApp (or set per person to always use WhatsApp) |
 | "Who called" · "Call back" | Reads missed calls and returns the last one |
 | "Play the Bible" · "Read John chapter 3" · "Next chapter" | Bible from the phone's own audio files, or online |
-| "My library" · "Play music" · "Play the book …" | Music and audiobooks on the phone, or free LibriVox books |
+| "My library" · "Play music" · "Play the book …" | Music and audiobooks on the phone (also kept up to date from a shared Google Drive folder), or free LibriVox books |
 | "Play the news" · "Play the radio" | News podcast and internet radio |
 | "Pause" · "Continue" | Remembers the place, even after a restart |
 | "What time is it" · "Battery" · "Where am I" · "Weather" · "Wi-Fi" | Speaks the answer |

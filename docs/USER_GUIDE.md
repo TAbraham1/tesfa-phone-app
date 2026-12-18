@@ -231,7 +231,8 @@ Tesfa Phone opens **Helper setup** the first time. It is a list of buttons in tw
     - **Tesfa's speaking voice**: the phone's default voice or one of the installed voices for the user's language. Tap one to hear it. **Get more voices** opens Android's text-to-speech settings.
     - **Offline voice**: **Download offline English**, used by Enhanced listening when there is no internet.
 12. **My library** – audio folders on the phone (see below).
-13. **Online listening** – holy book, news and radio (see below).
+13. **Google Drive library** – a library you keep up to date from far away (see below).
+14. **Online listening** – holy book, news and radio (see below).
 
 **Tools**: **Audio test** (microphone and voice check), **Phone cleanup** (remove or turn off apps the user does not need), **Leave Tesfa**, and **Problem report**.
 
@@ -248,6 +249,26 @@ In Helper setup, tap **My library**:
 5. After adding or deleting files in that folder, tap **Check again**. To take something away, tap **Remove**.
 
 **How a Bible should be laid out** so that "Read John chapter 3" finds the right file: one folder per book, with the chapter number as the last number in each file name, for example `1 old testament/1-Genesis/039 - Genesis - 39.mp3` and `2 new testament/4-John/003 - John - 3.mp3`. Also fine: Faith Comes By Hearing downloads (`B04___03_John…mp3`), or all 1189 chapters in Bible order in one folder.
+
+### B3b. Google Drive library – update the library from far away
+
+With this, you can add music, audiobooks or a Bible from your own phone or computer, and the user's phone gets them by itself. Nobody needs to touch the user's phone.
+
+**Set up the folder (on your side, once)**
+1. In Google Drive, make a folder, for example **Tesfa Library**.
+2. Inside it, make one folder for each thing the user can ask for, named the way the user will say it: **Tigrinya Bible**, **Mezmur**, **Book Pilgrim's Progress**. Names with Bible, Quran, music, song, mezmur or book go on that shelf; the rest go on Other. A folder may hold more folders, for example one per Bible book (laid out as in B3a).
+3. Upload the audio files (MP3 is best) into those folders.
+4. Share **Tesfa Library**: **Share → General access → Anyone with the link (Viewer) → Copy link**. Anyone who has this link can see the files, so only give it to people you trust.
+
+**Connect the phone (once), in one of two ways**
+- **In Helper setup:** tap **Google Drive library**, paste the link, tap **Save and check now**.
+- **By text message, from far away:** send the link by SMS to the user's phone from the **emergency contact's** phone or a **speed-dial** number. Tesfa connects the library and tells the user "Your library is connected". A text with a link from any other number is read out as an ordinary message and changes nothing. A new link sent the same way replaces the old one.
+
+**What happens next**
+- The phone checks the folder every few hours on Wi-Fi (tick **Also download on mobile data** to use data too), downloads what is new and deletes what you removed. Files play from the phone, without the internet.
+- It always leaves at least 500 MB free. If the phone is full, the page says so; the rest arrives once there is room.
+- When something new has finished downloading, the user hears "New in your library: …" the next time Tesfa opens. They ask for it like anything else in the library: "my library", "play Mezmur".
+- The **Google Drive library** page shows the last check and what is on the phone. **Remove Drive library** deletes the downloaded files from the phone (nothing is deleted in Drive).
 
 **Online listening** (its own button in Helper setup):
 - **Holy book**: Bible, Quran or None. This is what "my holy book" means.
