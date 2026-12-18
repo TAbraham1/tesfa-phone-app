@@ -221,12 +221,15 @@ Tesfa Phone opens **Helper setup** the first time. It is a list of buttons in tw
 3. **Volume keys** – opens Accessibility. Open **Tesfa Phone volume keys** (maybe under "Downloaded apps") and turn it **On**.
 4. **Phone app** – pick **Tesfa Phone**. If a list of default apps opens instead, pick it under **Phone**. Tesfa then shows its own big call screen for every call.
 5. **Home screen** – pick **Tesfa Phone**.
-6. **Emergency contact** – opens its own page. Tap **Choose from Contacts** to pick the person and number in the phone's own Contacts app. Or tap **Search by name**: type the first letters of the name (for example `ab te` finds "Abraham Tesfa"); there is one line per person, and if they have several numbers Tesfa asks which one (Mobile, Home, Work...). You can also type a name and number by hand.
+6. **Emergency contact** – opens its own page. Tap **Choose from Contacts** to pick the person in the phone's own Contacts app; if they have several numbers, Tesfa asks which one. Or tap **Search by name**: type the first letters of the name (for example `ab te` finds "Abraham Tesfa"); there is one line per person, and if they have several numbers Tesfa asks which one (Mobile, Home, Work...). You can also type a name and number by hand.
 7. **Speed dial** – opens a page with the numbers 1 to 9. Tap an empty number to choose a person in Contacts. Tap a used number to change it (Contacts or Search by name) or **Remove** it.
 8. **WhatsApp and Messenger calling** – turn on notification access, so Tesfa can answer those calls, and choose who should always be called on WhatsApp. See [WhatsApp and Messenger](WHATSAPP_AND_CLEANUP.md).
 9. **Name and language** – the user's name (used in greetings) and the language (empty = the phone's language).
 10. **Speaking speed** – move the slider and tap **Test voice**.
-11. **Voice options** – enhanced voice, and **Download offline English** for voice commands without internet.
+11. **Voice options** – three parts:
+    - **How Tesfa listens**: **Standard** (recommended, the phone's normal speech service) or **Enhanced** (Google's recognizer, offline pack, word hints, waits longer for slow speakers). If commands stop working on Enhanced, go back to Standard.
+    - **Tesfa's speaking voice**: the phone's default voice or one of the installed voices for the user's language. Tap one to hear it. **Get more voices** opens Android's text-to-speech settings.
+    - **Offline voice**: **Download offline English**, used by Enhanced listening when there is no internet.
 12. **My library** – audio folders on the phone (see below).
 13. **Online listening** – holy book, news and radio (see below).
 
