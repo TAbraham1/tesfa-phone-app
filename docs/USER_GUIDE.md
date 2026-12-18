@@ -221,8 +221,8 @@ Tesfa Phone opens **Helper setup** the first time. It is a list of buttons in tw
 3. **Volume keys** – opens Accessibility. Open **Tesfa Phone volume keys** (maybe under "Downloaded apps") and turn it **On**.
 4. **Phone app** – pick **Tesfa Phone**. If a list of default apps opens instead, pick it under **Phone**. Tesfa then shows its own big call screen for every call.
 5. **Home screen** – pick **Tesfa Phone**.
-6. **Emergency contact** – opens its own page. Tap **Choose from contacts**, type the first letters of the name (for example `ab te` finds "Abraham Tesfa") and tap the number. A person with several numbers has one line per number, marked Mobile, Home, Work and so on. You can also type a name and number by hand.
-7. **Speed dial** – opens a page with the numbers 1 to 9. Tap a number and choose a person the same way. To empty a number, tap it and choose **Remove**.
+6. **Emergency contact** – opens its own page. Tap **Choose from Contacts** to pick the person and number in the phone's own Contacts app. Or tap **Search by name**: type the first letters of the name (for example `ab te` finds "Abraham Tesfa"); there is one line per person, and if they have several numbers Tesfa asks which one (Mobile, Home, Work...). You can also type a name and number by hand.
+7. **Speed dial** – opens a page with the numbers 1 to 9. Tap an empty number to choose a person in Contacts. Tap a used number to change it (Contacts or Search by name) or **Remove** it.
 8. **WhatsApp and Messenger calling** – turn on notification access, so Tesfa can answer those calls, and choose who should always be called on WhatsApp. See [WhatsApp and Messenger](WHATSAPP_AND_CLEANUP.md).
 9. **Name and language** – the user's name (used in greetings) and the language (empty = the phone's language).
 10. **Speaking speed** – move the slider and tap **Test voice**.
@@ -230,7 +230,7 @@ Tesfa Phone opens **Helper setup** the first time. It is a list of buttons in tw
 12. **My library** – audio folders on the phone (see below).
 13. **Online listening** – holy book, news and radio (see below).
 
-**Tools**: **Audio test** (microphone and voice check), **Leave Tesfa**, and **Problem report**.
+**Tools**: **Audio test** (microphone and voice check), **Phone cleanup** (remove or turn off apps the user does not need), **Leave Tesfa**, and **Problem report**.
 
 Each page has **‹ Helper setup** at the top and **Done** at the bottom; what you typed is kept. When you are finished, tap **Done, back to Tesfa**. The phone greets the user.
 

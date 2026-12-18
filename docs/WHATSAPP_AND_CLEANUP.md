@@ -61,7 +61,7 @@ whenever Mike is on WhatsApp, and a normal phone call otherwise.
    see contacts (WhatsApp → Settings → Privacy, or Android App info → Permissions → Contacts).
    Open WhatsApp once so it adds its rows to the contacts.
 2. In WhatsApp and Messenger keep **notifications on, with message preview**.
-3. Open Tesfa **Helper setup** → scroll down → **5. WhatsApp, Messenger and phone cleanup**.
+3. Open Tesfa **Helper setup** → **WhatsApp and Messenger calling**.
 4. Tap **Open notification access** and allow **Tesfa Phone**. If it is greyed out, use the
    "Allow restricted settings" button in Helper setup first.
 5. The status at the top must show WhatsApp installed, Notification access **Done** and the
@@ -80,9 +80,11 @@ whenever Mike is on WhatsApp, and a normal phone call otherwise.
 
 ### 3.3 Phone cleanup (screen only, nothing is spoken)
 
+Open **Helper setup** → **Tools** → **Phone cleanup**. The apps are listed in groups, each with its icon: **Can be uninstalled** (orange), **Built in, can be turned off** (grey), **Already turned off**, and **Keep, Tesfa needs these** (green, with the reason).
+
 New phones come with many apps the user will never use. Because Tesfa is the home screen he
 never sees them, but they still make sounds, show pop-ups and use battery. The cleanup list
-on the same page helps the helper remove them:
+helps the helper remove them:
 
 - Every app on the phone is listed. Apps Tesfa needs are at the bottom, marked **KEEP** with a
   reason (this app, WhatsApp / Messenger, phone, text messages, speech and voice
