@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: User guide
+    url: https://github.com/TAbraham1/tesfa-phone-app/blob/main/docs/USER_GUIDE.md
+    about: How to set up and use Tesfa Phone, with troubleshooting for helpers.

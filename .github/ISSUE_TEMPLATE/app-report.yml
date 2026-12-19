@@ -1,0 +1,33 @@
+name: App report (sent from Tesfa Phone)
+description: Filled in by Tesfa Phone when a helper taps "Send on GitHub" in Helper setup. Check it, remove anything private, then press Create.
+title: "App report: "
+labels: ["app-report"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for sending this. Everything below was filled in by the app. **Please read it and remove anything private** (names, phone numbers, addresses) before you press **Create**. This page is public.
+  - type: textarea
+    id: notes
+    attributes:
+      label: Voice notes from the user
+      description: What the user said after "feedback", with the date.
+  - type: textarea
+    id: problems
+    attributes:
+      label: Crashes
+      description: Technical details of the last crash. No personal data.
+  - type: textarea
+    id: usage
+    attributes:
+      label: Usage counts
+      description: Only if the helper turned on usage counts. How often each command was used and how often Tesfa did not understand.
+  - type: input
+    id: phone
+    attributes:
+      label: Phone and Tesfa version
+  - type: textarea
+    id: extra
+    attributes:
+      label: Anything the helper wants to add
+      description: For example, what was happening when the problem started.

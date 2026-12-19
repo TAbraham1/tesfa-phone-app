@@ -56,7 +56,17 @@ If a setting is greyed out (Android 13 and newer), tap **Allow restricted settin
 
 ## Feedback and ideas
 
-Found a problem, or have an idea? [Open an issue](https://github.com/TAbraham1/tesfa-phone-app/issues). If something goes wrong on a phone, open Helper setup → **Problem report** → **Copy problem report** and paste it into the issue.
+Found a problem, or have an idea? [Open an issue](https://github.com/TAbraham1/tesfa-phone-app/issues/new/choose) and pick **Something went wrong** or **Idea or request**.
+
+Tesfa also collects feedback on the phone itself:
+
+- **Voice notes:** the user says "Feedback" (or taps with three fingers) and speaks a short note.
+- **Crash reports:** if Tesfa stops unexpectedly, the technical details are kept.
+- **Usage counts (opt-in, off by default):** counts only, such as how often calls are made or how often Tesfa did not understand. No names, numbers or messages.
+
+Nothing leaves the phone by itself. In Helper setup, under Tools, the **Feedback** page shows what is waiting, and **Send on GitHub** opens a pre-filled report that the helper reads and then submits. See [Feedback and privacy](docs/USER_GUIDE.md#b9-feedback-and-privacy) in the user guide.
+
+If something goes wrong on a phone, open Helper setup → **Problem report** → **Copy problem report** and paste it into the issue.
 
 ## Dedication
 

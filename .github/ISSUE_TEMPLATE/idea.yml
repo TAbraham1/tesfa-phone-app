@@ -1,0 +1,24 @@
+name: Idea or request
+description: Something that would make Tesfa Phone better for a blind user.
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would help?
+      placeholder: A way to hear who called while I was asleep.
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why would it help?
+      description: What does the user do today, and what is hard about it?
+  - type: dropdown
+    id: who
+    attributes:
+      label: Who is asking?
+      options:
+        - The user (blind or low vision)
+        - A family member or helper
+        - Someone else

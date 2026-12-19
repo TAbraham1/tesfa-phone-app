@@ -1,0 +1,54 @@
+name: Something went wrong
+description: Tesfa Phone did something wrong or stopped working.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for helping. This page is public, so please leave out names and phone numbers.
+        Tip: in Helper setup, the **Feedback** card can fill in a report for you, including crash details.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      placeholder: I said "call Almaz" and Tesfa called someone else.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What should have happened?
+  - type: dropdown
+    id: area
+    attributes:
+      label: Which part of Tesfa?
+      options:
+        - Making or answering calls
+        - Speed dial
+        - WhatsApp or Messenger
+        - Messages (SMS)
+        - Listening (Bible, books, music, radio, news)
+        - Questions, time, weather, battery
+        - Understanding speech
+        - Taps and gestures
+        - Helper setup
+        - Something else
+  - type: dropdown
+    id: often
+    attributes:
+      label: How often does it happen?
+      options:
+        - Every time
+        - Sometimes
+        - Once
+  - type: input
+    id: phone
+    attributes:
+      label: Phone model, Android version and Tesfa build
+      placeholder: Xiaomi Redmi 12, Android 14, build 41
+  - type: textarea
+    id: report
+    attributes:
+      label: Problem report (optional)
+      description: In Helper setup, tap "Copy problem report" and paste it here.
+      render: text

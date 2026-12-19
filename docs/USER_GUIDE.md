@@ -29,12 +29,15 @@ I built this phone for him, and for everyone like him, so that they can call, me
 
 | Do this | What happens |
 |---|---|
-| **Tap once** | A short **beep**. Now say what you want. |
-| **Tap twice** (quickly) | Tesfa reads the menu of things you can say. Tap twice again for more. |
-| **Draw a number** 1 to 9 with one finger | Speed dial (see A3). |
+| **Tap once** (or press and hold) | A short **beep**. Now say what you want. |
+| **Tap twice** (quickly) | Tesfa reads the menu of things you can say. Tap twice again, or swipe right, for more. |
+| **Draw a number** 1 to 9 with one finger | Speed dial: Tesfa says the name and calls (see A3). |
+| **Swipe right or left** while something plays | The next or the previous chapter (or song). |
 | **Hold volume down** (about one second) | Talk to Tesfa from anywhere. During a call, it hangs up. |
 
-You feel a short buzz when Tesfa takes your tap.
+**In the library** the screen works differently (see A6c): swipe to move, **tap once to open**, tap twice to go back, press and hold to talk.
+
+You feel a short buzz when Tesfa takes your tap. When Tesfa has heard you, you hear a second, lower tone.
 
 #### The sound code
 
@@ -71,7 +74,7 @@ To stop anything, say **"Cancel"** or **"Stop"**. To hear the last sentence agai
 
 If the phone cannot find the name, it says so. Say the name again, or say the number. If a name only **sounds** like one of your contacts, you hear the **confirm** beeps and the name, for example "Almaz?". **Tap twice** to call, **tap once** to cancel. (The first few times Tesfa says the whole sentence.)
 
-**Speed dial:** say **"Call 3"**, or **draw a 3** with one finger anywhere on the screen, a few centimetres tall. You hear the **confirm** beeps, then the number and the name. **Tap twice** to call, or **tap once** to cancel. Your helper chooses who is on numbers 1 to 9.
+**Speed dial:** say **"Call 3"**, or **draw a 3** with one finger anywhere on the screen, a few centimetres tall. Tesfa says the number and the name ("3. Calling Sara. Tap once to stop.") and then calls. **Tap once** while it is speaking to stop the call, or **tap twice** to call at once. Your helper chooses who is on numbers 1 to 9.
 
 **When the phone rings,** Tesfa says who is calling **once**, for example "Ben calling." The ringtone keeps ringing. The whole screen becomes one big **Answer** button.
 - **Tap anywhere** (the top two thirds of the screen) to answer. You hear the **done** beeps.
@@ -122,12 +125,13 @@ When a new message arrives, the phone says "New message from …". Hold volume d
 | "Open WhatsApp" (or any app name) | Opens that app. Inside other apps you may need TalkBack. |
 | "About" | Who made Tesfa Phone, and for whom. |
 | "Read text" | Opens a reading app (Google Lookout or Be My Eyes) to read a letter or label with the camera. |
+| "Feedback" (or tap with **three fingers**) | Leave a short spoken note for the people who make Tesfa: what works, what went wrong, or what you would like. The phone reads it back. **Tap twice** to save it, or **tap once** to cancel. Your helper sends it later. |
 
 ### A6a. The Tesfa menu – when you forget what to say
 
 **Tap twice**, or say **"Tesfa menu"**. The phone reads a short part of the list, then says *"Tap twice for more, or tap once and say what you want."*
 
-- **Tap twice** (or say **"Next"**) to hear the next part. There are nine parts: calls, messages, WhatsApp and Messenger, information, listening, controlling what plays, questions, the phone, and help.
+- **Tap twice** (or say **"Next"**) to hear the next part. There are ten parts: calls, messages, WhatsApp and Messenger, information, listening, controlling what plays, questions, the phone, feedback, and help.
 - Say **"Back"** to hear the part before, or **"Repeat"** to hear the same part again.
 - As soon as you hear what you need, just say it. For example, after the information part you can say "Battery" straight away.
 - If you say nothing, the menu closes. Tap the screen when you are ready.
@@ -159,13 +163,19 @@ Questions work best for people, places, illnesses, history and things. The phone
 | "Play the radio" (and a station name) | A radio station. |
 | "Play the Quran" / "Surah Yasin" | The Quran, if your helper set it up. |
 
-**Walking through the library.** After "My library", Tesfa reads the folders one at a time and waits a moment after each one.
-- **Tap twice** to choose the one you just heard. A folder opens and Tesfa reads what is inside it. A file starts playing, and the files after it play next.
-- **Swipe right** for the next choice, **swipe left** for the one before.
-- The first choice is **Continue …** (where you stopped last) or, inside a folder, **Play all of …**. The last choice in a folder is **Back to …**.
-- Or tap once and say a number, a name, "back", "repeat" or "where am I".
+**Walking through the library.** After "My library", Tesfa reads the choices one at a time and waits a moment after each one.
 
-**While something plays**, swipe right for the next part and left for the one before. Or tap the screen (or hold volume down). It stops so you can speak. Then say:
+| Do this | What happens |
+|---|---|
+| **Tap once** | Chooses the one you just heard. A folder opens and Tesfa reads what is inside it. A file starts playing, and the files after it play next. |
+| **Swipe right** (or down) | The next choice. |
+| **Swipe left** (or up) | The choice before. |
+| **Tap twice** | Up one folder; at the top, out of the library. |
+| **Press and hold**, or hold volume down | Talk: say a number ("3"), a name, "next", "back", "repeat" or "where am I". |
+
+The first choice is **Continue …** (where you stopped last) or, inside a folder, **Play all of …**. The last choice in a folder is **Back to …**. Tesfa does not listen by itself in the library, so you can take your time. Say "Cancel" to leave.
+
+**While something plays**, swipe right or left with one finger for the next or the previous part. Or tap the screen (or hold volume down). It stops so you can speak. Then say:
 
 | Say | What happens |
 |---|---|
@@ -317,7 +327,7 @@ Do these checks with the user:
 3. Call the phone from another phone; answer by tapping the green screen.
 4. Send a test message and read it back with "Read my messages".
 5. With the emergency contact's agreement, say "Emergency" once.
-6. Tap twice to hear the menu, and tap twice again for more, together with the user. Try speed dial: draw a 1, then tap twice.
+6. Tap twice to hear the menu, and tap twice again for more, together with the user. Try speed dial: draw a 1; Tesfa says the name and calls.
 7. Say "Wi-Fi", then ask a question such as "What is Lalibela?".
 8. Say "Read John chapter 3"; tap and say "next chapter", "next book", "pause", "continue". Ring the phone while it plays.
 
@@ -343,3 +353,28 @@ The full list of checks is in [TEST_PLAN.md](TEST_PLAN.md).
 | Questions always say "I need the internet" | Check Wi-Fi or mobile data. Tesfa only counts the internet as working when Android has checked it (no "No internet" mark on the Wi-Fi). |
 | "Ask Google" opens a screen but nothing speaks | Open the Google app, finish its first-time setup, and turn on spoken results / Gemini voice replies. |
 | App does not install | Allow "Install unknown apps"; free up space; uninstall an older Tesfa Phone first if the signature changed. |
+
+### B9. Feedback and privacy
+
+Tesfa Phone keeps feedback **on the phone** until you decide to send it. Nothing is sent by itself, and there are no ads, accounts or trackers.
+
+**What is collected**
+
+| What | When | What it contains |
+|---|---|---|
+| Voice notes | The user says "Feedback" (or taps with three fingers) and saves a note. | The words of the note, as the phone heard them, and the date. |
+| Crashes | Automatically, if Tesfa stops unexpectedly. | The date and technical details of the crash. No names, numbers or messages. |
+| Usage counts | **Only if you turn on** "Share anonymous usage counts". Off by default. | Counts only, such as "call: 12", "contact not found: 3", "call confirmed by tap: 9". |
+| Things Tesfa did not understand | Only with usage counts on. The last 10 are kept. | The words Tesfa could not understand. These can include names, so they are **only sent if you tick the box** under the counts. |
+
+**Sending it**
+
+Open Helper setup and find the **Feedback** card. It says what is waiting, for example "2 voice notes, 1 crash".
+
+- **Send on GitHub** opens a new report on the project's GitHub page with everything filled in. Read it, remove anything private, and press **Create**. You need a free GitHub account. The report is public.
+- **Copy as text** copies the same report, so you can paste it into a message instead.
+- After sending, tap **I sent it: clear** so the next report only has new things.
+
+Turning usage counts off deletes the counts and the saved phrases straight away.
+
+You can also report a problem or suggest an idea without the app: open [Issues](https://github.com/TAbraham1/tesfa-phone-app/issues/new/choose) and pick **Something went wrong** or **Idea or request**.
