@@ -56,7 +56,22 @@ Tesfa uses a few short sounds instead of talking, so you are not tired by the sa
 | Three notes going **up** (do, mi, sol) | three buzzes | **The phone is awake.** Tesfa is ready. |
 | Two **slow low** notes, twice | two long buzzes | **The battery is low.** Put the phone on the charger. |
 
-The sounds are as loud as Tesfa's voice. Your helper can play them all in Helper setup → Buttons and alerts → **Play the sound code**.
+The sounds are as loud as Tesfa's voice.
+
+**Learn the sounds.** Tap once and say **"learn the sounds"**. Tesfa says each sound's name and what it means, then plays it. Swipe to go to the next one or back. While a sound is playing in the lesson you can change it:
+
+| To | Do |
+|---|---|
+| Hear another tone (Clear, Bell, Strong, Soft) | Tap twice, or tap once and say **"change"** |
+| Make it louder or quieter | Tap once, say **"louder"** or **"quieter"** |
+| Make it higher or lower | Tap once, say **"higher"** or **"lower"** |
+| Go to a sound | Tap once and say its name, for example **"battery"** |
+| Test yourself | Tap once, say **"quiz"** |
+| Finish | Tap once, say **"stop"** |
+
+**Sound quiz.** Say **"sound quiz"**. Tesfa plays a sound and asks "Which sound is this?". Tap once and say its name, for example "done", "battery" or "talk now". Tesfa says if you were right and keeps the score. Swipe for another sound, tap twice to hear it again, say "stop" to finish.
+
+Your helper can change the sounds too, in Helper setup → **Sounds**.
 
 The first few times, Tesfa also says the words. After that it only beeps. To hear words, tap twice for the menu, or say **"Repeat"**.
 
@@ -296,14 +311,18 @@ Tesfa Phone opens **Helper setup** the first time. It is a numbered list of butt
     - *Phone idle*: hold volume down to talk to Tesfa; hold volume up to hear the time and battery.
     - *A call is ringing*: volume up answers, volume down declines. (Off: the volume keys only silence the ringer, as on any phone.)
     - *During a call*: hold volume down to hang up.
-    - *Sounds and spoken alerts*: the **wake-up sound** and "Tesfa is ready" when the screen is turned on, **battery reminders**, and **loud beeps** (as loud as the voice). **Play the sound code** plays every sound with its name.
+    - *Sounds and spoken alerts*: the **wake-up sound** and "Tesfa is ready" when the screen is turned on, and **battery reminders**. **Sounds: tone, pitch and volume** opens the Sounds page (next item).
     - The **power button** cannot be changed by any app: it turns the screen off and on, and holding it opens Android's power menu.
+14. **Sounds** – the 9 prompt sounds (see "The sound code"). The row shows how many are on and their volume.
+    - *All sounds*: **Volume of all sounds** (next to Tesfa's voice; the phone's volume buttons still set the overall loudness), **Loud beeps** (on the media volume, like the voice; off: the quieter system volume), **Buzz with each sound**, **Play all the sounds**, and **Back to the original sounds**.
+    - **Say and play each sound**: Tesfa says each sound's name and meaning, then plays it. Good for learning them together.
+    - *Each sound*: **Play this sound** on or off, **Tone** (Clear, Bell, Strong, Soft), **Pitch** (Low, Normal, High), **Volume**, and **Play**. Every change plays the sound. The notes stay the same, so the meaning does not change. Strong is the loudest on a small speaker; Bell rings out; Soft is gentle.
 
 **4. Listening**
 
-14. **My library** – audio folders on the phone (see below).
-15. **Google Drive library** – a library you keep up to date from far away (see below).
-16. **Online listening** – holy book, news and radio (see below).
+15. **My library** – audio folders on the phone (see below).
+16. **Google Drive library** – a library you keep up to date from far away (see below).
+17. **Online listening** – holy book, news and radio (see below).
 
 **Tools**: **Audio test** (does the microphone work at all), **Voice check** (see B6a), **Phone cleanup** (remove or turn off apps the user does not need), **Leave Tesfa**, **Feedback** (see B9) and **Problem report**.
 
@@ -416,7 +435,7 @@ If a name is often wrong:
 |---|---|
 | "Speech recognition is not available" | Install or update the Google app; set it as the default voice input service. |
 | Volume key service turns itself off, or holding volume down only lowers the volume | Helper setup shows "Android stopped it" on Volume keys. Turn it off and on in Accessibility, and do **Keep Tesfa running** (on Xiaomi also Autostart and Battery saver → No restrictions). |
-| The beeps are too quiet | Buttons and alerts → **Loud beeps** on; the beeps then follow the voice's volume: press volume up, or say "louder". |
+| The beeps are too quiet | Helper setup → **Sounds**: **Loud beeps** on (the beeps then follow the voice's volume: press volume up, or say "louder"), **Volume of all sounds** at 100%, and try the **Strong** tone. The user can also say "learn the sounds" and "louder". |
 | Tesfa mishears names | Use Tools → **Voice check** (B6a). |
 | Caller name not announced | Check Call log and Contacts permissions are allowed. |
 | Holding volume down does nothing with the screen off | Some phones do not pass keys to the service when the screen is off. Tell the user to press power first. |

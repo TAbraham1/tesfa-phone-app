@@ -21,7 +21,7 @@ The whole screen is one big button. There is nothing to find.
 
 **Calls** get Tesfa's own call screen: the whole screen is a green **Answer** button with a red **Decline** strip at the bottom. During a call, the top turns the speaker on or off and the bottom hangs up. Tesfa says who is calling. This works for normal calls and for WhatsApp and Messenger calls.
 
-**Beeps instead of talk.** Repeated actions use a short sound code (with matching buzzes) instead of sentences: a rising bloop means talk now, two low ticks mean heard, rising beeps mean done, falling beeps mean cancelled, two quick beeps mean "tap twice to confirm", three falling beeps mean the call ended. Tesfa says the full sentences only the first few times. See "The sound code" in the [user guide](docs/USER_GUIDE.md#the-sound-code).
+**Beeps instead of talk.** Repeated actions use a short sound code (with matching buzzes) instead of sentences: a rising bloop means talk now, two low ticks mean heard, rising beeps mean done, falling beeps mean cancelled, two quick beeps mean "tap twice to confirm", three falling beeps mean the call ended. Tesfa says the full sentences only the first few times. Each sound's tone, pitch and volume can be changed in Helper setup → Sounds, and the user can say "learn the sounds" to hear and change them, or "sound quiz" to practise. See "The sound code" in the [user guide](docs/USER_GUIDE.md#the-sound-code).
 
 ## What you can say
 
