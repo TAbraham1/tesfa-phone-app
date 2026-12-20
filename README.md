@@ -10,15 +10,18 @@ The whole screen is one big button. There is nothing to find.
 
 | Do this | What happens |
 |---|---|
-| **Tap once** | Beep, then say what you want ("Call Sara", "Play the Bible") |
+| **Tap once** | A rising bloop, then say what you want ("Call Sara", "Play the Bible") |
 | **Tap twice** | Hear the menu of things you can say (tap twice again for more) |
-| **Draw a number (1–9)** with one finger | Speed dial: Tesfa says the name, **tap twice to call** |
+| **Draw a number (1–9)** with one finger | Speed dial: Tesfa says the name and calls (tap once to stop) |
 | **Hold volume down** | Talk to Tesfa from anywhere, or hang up during a call |
+| **Hold volume up** | Hear the time, the battery and whether the internet works |
+| **Volume up / down while it rings** | Answer / decline |
+| **Power button** | Screen off and on; when it comes on, three rising notes and "Tesfa is ready", the time and battery |
 | **Two fingers, tap twice** | Helper setup (for a sighted helper) |
 
 **Calls** get Tesfa's own call screen: the whole screen is a green **Answer** button with a red **Decline** strip at the bottom. During a call, the top turns the speaker on or off and the bottom hangs up. Tesfa says who is calling. This works for normal calls and for WhatsApp and Messenger calls.
 
-**Beeps instead of talk.** Repeated actions use a short sound code (with matching buzzes) instead of sentences: one high beep means listening, rising beeps mean done, falling beeps mean cancelled, two quick beeps mean "tap twice to confirm", three falling beeps mean the call ended. Tesfa says the full sentences only the first few times. See "The sound code" in the [user guide](docs/USER_GUIDE.md#the-sound-code).
+**Beeps instead of talk.** Repeated actions use a short sound code (with matching buzzes) instead of sentences: a rising bloop means talk now, two low ticks mean heard, rising beeps mean done, falling beeps mean cancelled, two quick beeps mean "tap twice to confirm", three falling beeps mean the call ended. Tesfa says the full sentences only the first few times. See "The sound code" in the [user guide](docs/USER_GUIDE.md#the-sound-code).
 
 ## What you can say
 
@@ -27,6 +30,7 @@ The whole screen is one big button. There is nothing to find.
 | "Call Ben" · "Call 3" · "Call 0911 234 567" | Calls a contact, a speed-dial number or a number. Names are matched by sound; if unsure, Tesfa asks first |
 | "WhatsApp call Ben" | Calls on WhatsApp (or set per person to always use WhatsApp) |
 | "Who called" · "Call back" | Reads missed calls and returns the last one |
+| "My contacts" | Reads the contacts one at a time: swipe to move, tap twice to call |
 | "Play the Bible" · "Read John chapter 3" · "Next chapter" | Bible from the phone's own audio files, or online |
 | "My library" · "Play music" · "Play the book …" | Music and audiobooks on the phone (also kept up to date from a shared Google Drive folder), or free LibriVox books |
 | "Play the news" · "Play the radio" | News podcast and internet radio |
@@ -34,7 +38,10 @@ The whole screen is one big button. There is nothing to find.
 | "What time is it" · "Battery" · "Where am I" · "Weather" · "Wi-Fi" | Speaks the answer |
 | "Who is …" · "What is …" · "Ask Google" | Answers from Wikipedia, or hands over to Google Assistant |
 | "Louder" · "Quieter" · "Repeat" · "Cancel" | — |
+| "Menu listening" · "Part 6" | Goes straight to that part of the 9-part menu |
 | "Emergency" · "Help me" | Texts the emergency contact with the location, then calls them |
+
+**Battery:** Tesfa says when the battery is low (20, 15, 10, 5 and 3 percent), when the charger goes in or out, and when it is full.
 
 **Without internet:** calls, speed dial, the time, battery, contacts, the emergency call and music or books saved on the phone all work. Voice commands work offline once Google's offline English pack is downloaded (a button in Helper setup does it).
 
@@ -46,7 +53,8 @@ The whole screen is one big button. There is nothing to find.
    2. **Volume keys**: turn on *Tesfa Phone volume keys* in Accessibility.
    3. **Phone app**: choose Tesfa Phone.
    4. **Home screen**: choose Tesfa Phone.
-3. Tap **Emergency contact** and **Speed dial** to choose people from the contacts, set the user's name, and tap **Done, back to Tesfa**.
+3. Tap **Keep Tesfa running** and allow it (so the buttons work with the screen off).
+4. Tap **Emergency contact** and **Speed dial** to choose people from the contacts, set the user's name, look at **Buttons and alerts**, and tap **Done, back to Tesfa**.
 
 If a setting is greyed out (Android 13 and newer), tap **Allow restricted settings** in Helper setup. Full instructions: [User guide, part B](docs/USER_GUIDE.md#part-b--for-the-helper).
 

@@ -130,6 +130,8 @@ accessibility service now also reads window content (to press WhatsApp's Send).
 
 Use a test phone with WhatsApp and Messenger signed in and a second phone as "Mike".
 
+The same cases, with step-by-step instructions (what to press, what to say, what you hear), are in TEST_PLAN.md parts B7 and B16.
+
 | ID | Steps | Expected |
 |---|---|---|
 | T-WA-01 | Say "WhatsApp call Mike". | "Calling Mike on WhatsApp", WhatsApp voice call starts (note if WhatsApp shows an extra confirmation). |
@@ -142,7 +144,7 @@ Use a test phone with WhatsApp and Messenger signed in and a second phone as "Mi
 | T-WA-08 | After T-WA-06 say "reply", "OK", "send". | Mike receives "OK". |
 | T-WA-09 | Say "read WhatsApp messages", then "next", "stop". | Messages read newest first. |
 | T-WA-10 | Repeat T-WA-06 and T-WA-08 with Messenger. | Same results. |
-| T-WA-11 | Mike WhatsApp-calls the phone. Tap the green screen. | Announced repeatedly; call answered. |
+| T-WA-11 | Mike WhatsApp-calls the phone. Tap the green screen. | Announced once ("Call from Mike…" the first three times, then "Mike calling."); call answered; Tesfa's call screen comes back. |
 | T-WA-12 | Mike calls again. Press volume down. | Call declined. |
 | T-WA-13 | During a WhatsApp call, hold volume down. | Call ends, "Call ended". |
 | T-WA-14 | Repeat T-WA-11 to T-WA-13 with a Messenger call. | Same results. |
@@ -150,7 +152,7 @@ Use a test phone with WhatsApp and Messenger signed in and a second phone as "Mi
 | T-WA-16 | Say "Messenger call Mike". | Explains, calls on WhatsApp or offers a phone call. |
 | T-WA-17 | Receive an email or other app notification. | Nothing is said. |
 | T-WA-18 | Turn off "read the message text". Repeat T-WA-06. | Only "New WhatsApp message from Mike". |
-| T-WA-19 | Turn on "call uses WhatsApp". Say "call Mike". | WhatsApp call. "Call <non-WhatsApp contact>" makes a phone call. |
+| T-WA-19 | Turn on "call uses WhatsApp". Say "call Mike". | WhatsApp call. "Call <non-WhatsApp contact>" makes a phone call. With no internet, a phone call (WhatsApp cannot connect). |
 | T-CL-01 | Open the cleanup list. | All apps listed; Tesfa, WhatsApp, Messenger, Phone, Messages, Google, Settings, Play Store marked KEEP. |
 | T-CL-02 | Tap an added app → Uninstall. | Android's uninstall dialog; after OK the app disappears from the list. |
 | T-CL-03 | Tap a built-in app → Open App info → Disable. | App disabled; shown as already disabled or gone. |

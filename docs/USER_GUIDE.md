@@ -29,15 +29,16 @@ I built this phone for him, and for everyone like him, so that they can call, me
 
 | Do this | What happens |
 |---|---|
-| **Tap once** (or press and hold) | A short **beep**. Now say what you want. |
+| **Tap once** (or press and hold) | A rising **bloop**. Now say what you want. |
 | **Tap twice** (quickly) | Tesfa reads the menu of things you can say. Tap twice again, or swipe right, for more. |
 | **Draw a number** 1 to 9 with one finger | Speed dial: Tesfa says the name and calls (see A3). |
 | **Swipe right or left** while something plays | The next or the previous chapter (or song). |
 | **Hold volume down** (about one second) | Talk to Tesfa from anywhere. During a call, it hangs up. |
+| **Hold volume up** (about one second) | Hear the time, the battery and if the internet works. |
 
 **In the library** the screen works differently (see A6c): swipe to move, **tap once to open**, tap twice to go back, press and hold to talk.
 
-You feel a short buzz when Tesfa takes your tap. When Tesfa has heard you, you hear a second, lower tone.
+You feel a short buzz when Tesfa takes your tap. Start speaking when you hear the bloop: the microphone is open then. When Tesfa has heard you, you hear two soft low ticks.
 
 #### The sound code
 
@@ -45,24 +46,46 @@ Tesfa uses a few short sounds instead of talking, so you are not tired by the sa
 
 | Sound | Buzz | It means |
 |---|---|---|
-| One **high** beep | one short buzz | **Listening.** Say what you want now. |
-| One **low** beep | one tiny buzz | **Heard you.** Tesfa is thinking. |
-| Two beeps going **up** (low, high) | one long buzz | **Done.** Calling, answered, or speaker on. |
-| Two beeps going **down** (high, low) | two short buzzes | **Cancelled**, or speaker off. |
+| A quick **rising bloop** | one short buzz | **Talk now.** The microphone is open. |
+| Two soft **low ticks** | two tiny buzzes | **Got it.** Tesfa is thinking. |
+| Two beeps going **up** (low, high) | two short buzzes | **Done.** Calling, answered, or speaker on. |
+| Two beeps going **down** (high, low) | one buzz | **Cancelled**, or speaker off. |
 | Two **quick high** beeps | two quick buzzes | **Please confirm.** Tap twice for yes, tap once for no. |
-| Three beeps going **down** | one long buzz | **Call ended.** |
+| Three tones going **down** | one long buzz | **Call ended.** |
 | Three **low** beeps | three buzzes | **Something went wrong.** Tap and try again. |
+| Three notes going **up** (do, mi, sol) | three buzzes | **The phone is awake.** Tesfa is ready. |
+| Two **slow low** notes, twice | two long buzzes | **The battery is low.** Put the phone on the charger. |
+
+The sounds are as loud as Tesfa's voice. Your helper can play them all in Helper setup → Buttons and alerts → **Play the sound code**.
 
 The first few times, Tesfa also says the words. After that it only beeps. To hear words, tap twice for the menu, or say **"Repeat"**.
 
 The phone answers questions out loud. If it asks you a question, it listens again by itself, so you just answer.
 To stop anything, say **"Cancel"** or **"Stop"**. To hear the last sentence again, say **"Repeat"**.
 
-### A2. Where the buttons are
+### A2. The buttons
 
-- **Volume buttons** are on the side of the phone. Volume up is the one nearer the top.
-- A **short press** changes the loudness, as usual.
-- **Holding volume down** opens Tesfa Phone and listens, from anywhere.
+The **volume buttons** are on the side of the phone; volume up is the one nearer the top. The **power button** is usually just below them.
+"Hold" means press and keep pressing for about one second, until you feel the buzz.
+
+| When | Button | What it does |
+|---|---|---|
+| Any time, no call | **Hold volume down** | Tesfa opens and listens, from anywhere. |
+| Any time, no call | **Hold volume up** | Tesfa says the time, the battery, and if the internet works. |
+| Any time | **Short press** volume up or down | Louder or quieter, as on any phone. |
+| The phone is ringing | **Volume up** | Answer the call. |
+| The phone is ringing | **Volume down** | Say no to the call. |
+| In a call | **Hold volume down** | Hang up. |
+| Any time | **Power button** | Turns the screen off to save the battery, and on again. When the screen comes on you hear three rising notes and "Tesfa is ready", the time and the battery. Then tap the screen to talk. |
+
+If a button does not do this, your helper may have switched it off in Helper setup → Buttons and alerts.
+
+#### The battery
+
+- When the battery gets low (20, 15, 10, 5 and 3 percent) you hear two slow low notes, twice, and "The battery is low… Please put the phone on the charger."
+- When you put the charger in, Tesfa says "Charging" and the level. When you take it out, it says so too.
+- When the battery is full, Tesfa says "The battery is full. You can take the charger out."
+- To check at any time: **hold volume up**, or tap and say **"Battery"**.
 
 ### A3. Making a call
 
@@ -77,12 +100,14 @@ If the phone cannot find the name, it says so. Say the name again, or say the nu
 **Speed dial:** say **"Call 3"**, or **draw a 3** with one finger anywhere on the screen, a few centimetres tall. Tesfa says the number and the name ("3. Calling Sara. Tap once to stop.") and then calls. **Tap once** while it is speaking to stop the call, or **tap twice** to call at once. Your helper chooses who is on numbers 1 to 9.
 
 **When the phone rings,** Tesfa says who is calling **once**, for example "Ben calling." The ringtone keeps ringing. The whole screen becomes one big **Answer** button.
-- **Tap anywhere** (the top two thirds of the screen) to answer. You hear the **done** beeps.
-- **Tap the very bottom** of the screen to decline.
+- **Tap anywhere** (the top two thirds of the screen), or press **volume up**, to answer. You hear the **done** beeps.
+- **Tap the very bottom** of the screen, or press **volume down**, to decline.
 
 **During a call:** tap the **top** of the screen to turn the speaker on (beeps go up) or off (beeps go down). Tap the **bottom** of the screen, or **hold volume down**, to hang up. You hear the **call ended** beeps.
 
 **WhatsApp and Messenger calls** come in the same way, on the same screen. After you answer a Messenger call, Tesfa brings its own call screen back, so the bottom of the screen still hangs up.
+
+**Calling from your contacts without saying the name:** say **"My contacts"**. Tesfa reads one person at a time, for example "Abebe Kebede. 3 of 245." **Swipe right** for the next person, **swipe left** for the one before. When you hear the person you want, **tap twice** to call them. To jump, tap once and say a letter ("S") or a name. To send them a text, tap once and say **"Message"**. Say **"Cancel"** to leave the list.
 
 **Missed calls:** say **"Who called"**. The phone reads your last missed calls. Then say **"Call back"** to call the last person.
 
@@ -129,11 +154,23 @@ When a new message arrives, the phone says "New message from …". Hold volume d
 
 ### A6a. The Tesfa menu – when you forget what to say
 
-**Tap twice**, or say **"Tesfa menu"**. The phone reads a short part of the list, then says *"Tap twice for more, or tap once and say what you want."*
+**Tap twice**, or say **"Tesfa menu"**. The menu has **9 parts**, grouped by what you want to do. Each part starts with its name, for example *"Part 2 of 9. Messages."*, and ends with *"Tap twice for the next part. Or tap once and say what you want, or a part name."*
 
-- **Tap twice** (or say **"Next"**) to hear the next part. There are ten parts: calls, messages, WhatsApp and Messenger, information, listening, controlling what plays, questions, the phone, feedback, and help.
-- Say **"Back"** to hear the part before, or **"Repeat"** to hear the same part again.
-- As soon as you hear what you need, just say it. For example, after the information part you can say "Battery" straight away.
+| Part | Name | What it tells you |
+|---|---|---|
+| 1 | Calls and contacts | Call, my contacts, who called, call back, speed dial |
+| 2 | Messages | Read my messages, send a message, add a contact |
+| 3 | WhatsApp and Messenger | WhatsApp call, WhatsApp message, reading and replying |
+| 4 | Listening | My library, the Bible, books, music, news, radio |
+| 5 | While something plays | Pause, continue, next chapter, swipes |
+| 6 | Time, battery and weather | Time, battery, weather, where am I, Wi-Fi |
+| 7 | Questions | Ask a question, ask Google |
+| 8 | The phone and its buttons | What the volume buttons do, louder, quieter, open an app, read text |
+| 9 | Help and safety | Emergency, repeat, cancel, feedback, about |
+
+- **Tap twice** (or say **"Next"**) to hear the next part. Say **"Back"** for the part before, **"Repeat"** for the same part again.
+- **Go straight to a part:** say its name, for example **"Menu listening"**, **"The phone"** or **"Part 6"**.
+- As soon as you hear what you need, just say it. For example, in part 6 you can say "Battery" straight away.
 - If you say nothing, the menu closes. Tap the screen when you are ready.
 
 ### A6b. Wi-Fi, weather and questions
@@ -230,29 +267,45 @@ Be careful: saying "help me" starts the emergency call straight away. To just he
 
 ### B3. Helper setup (once)
 
-Tesfa Phone opens **Helper setup** the first time. It is a list of buttons in two groups, **Setup** and **Tools**. Each button shows its state: a **green** bar and ✓ means done, **red** and ✗ means still to do, **grey** means optional or just information. The short line under each name says what is set.
+Tesfa Phone opens **Helper setup** the first time. It is a numbered list of buttons in groups, in the order you need them. Each button shows its state: a **green** bar and ✓ means done, **red** and ✗ means still to do, **amber** means suggested, **grey** means optional or just information. The short line under each name says what is set.
 
-**Setup**
+**1. Start here** (Tesfa needs these to work)
 
-1. **Permissions** – tap it and choose **Allow** on every question.
+1. **Permissions** – tap it and choose **Allow** on every question. If something was refused, the row names it ("2 not allowed yet: Microphone, SMS"); tap again. If Android will not ask any more, Tesfa says so and opens **App info** → **Permissions**, where you allow each one.
 2. **Allow restricted settings** – shown only on Android 13 and newer while Volume keys or WhatsApp access is still off. Tap it for the steps: try to turn on Volume keys once so Android blocks it, then **Open App info** → **⋮** (top right) → **Allow restricted settings**. The button disappears once both are on, and the others are renumbered.
-3. **Volume keys** – opens Accessibility. Open **Tesfa Phone volume keys** (maybe under "Downloaded apps") and turn it **On**.
+3. **Volume keys** – opens Accessibility. Open **Tesfa Phone volume keys** (under "Downloaded apps" or "Installed services") and turn it **On**; accept Android's warning. Leave Android's own "volume keys shortcut" off. If the row later says "Android stopped it", turn it off and on again and do step 6.
 4. **Phone app** – pick **Tesfa Phone**. If a list of default apps opens instead, pick it under **Phone**. Tesfa then shows its own big call screen for every call.
-5. **Home screen** – pick **Tesfa Phone**.
-6. **Emergency contact** – opens its own page. Tap **Choose from contacts**: a list with one line per person opens. Type the first letters of the name to narrow it (for example `ab te` finds "Abraham Tesfa") and tap the person. If they have several numbers, Tesfa asks which one (Mobile, Home, Work...). You can also type a name and number by hand.
-7. **Speed dial** – opens a page with the numbers 1 to 9. Tap an empty number to choose a person the same way. Tap a used number to choose another person or **Remove** it.
-8. **WhatsApp and Messenger calling** – turn on notification access, so Tesfa can answer those calls, and choose who should always be called on WhatsApp. See [WhatsApp and Messenger](WHATSAPP_AND_CLEANUP.md).
-9. **Name and language** – the user's name (used in greetings), and the language the phone listens for and the voice accent: the phone's language, English (US), English (UK), or another code for a translated Tesfa. Tesfa's commands are in English, so keep an English choice.
-10. **Speaking speed** – move the slider and tap **Test voice**.
-11. **Voice options** – three parts:
-    - **How Tesfa listens**: **Standard** (recommended, the phone's normal speech service) or **Enhanced** (Google's recognizer, offline pack, word hints, waits longer for slow speakers). If commands stop working on Enhanced, go back to Standard.
+5. **Home screen** – pick **Tesfa Phone**. Helper setup comes back by itself so you can carry on.
+6. **Keep Tesfa running** – tap **Allow** so Android does not put Tesfa to sleep. Without this the volume buttons, call announcements and battery reminders can stop working when the screen is off. On **Xiaomi / Redmi / POCO** also open App info → **Battery saver** → **No restrictions**, and turn on **Autostart**. On **Samsung**: App info → Battery → **Unrestricted**.
+
+**2. People**
+
+7. **Emergency contact** – opens its own page. Tap **Choose from contacts**: a contact list opens with a search box at the top. Every contact is in the list; drag the handle on the right to scroll fast. Type a few letters to narrow it: the first letters of any part of the name (`ab te` finds "Abraham Tesfa"), any three letters inside a name, or digits of the number. Tap the person. If they have several numbers, Tesfa asks which one (Mobile, Home, Work...). You can also type a name and number by hand.
+8. **Speed dial** – opens a page with the numbers 1 to 9. Tap an empty number to choose a person the same way. Tap a used number to choose another person or **Remove** it.
+9. **WhatsApp and Messenger calling** – turn on notification access, so Tesfa can answer those calls, and tap **Choose who to call on WhatsApp** to tick people in the same contact list, then **Done**. When there is no internet, Tesfa calls them on the phone instead. See [WhatsApp and Messenger](WHATSAPP_AND_CLEANUP.md).
+
+**3. Voice, sounds and buttons**
+
+10. **Name and language** – the user's name (used in greetings), and the language the phone listens for and the voice accent: the phone's language, English (US), English (UK), or another code for a translated Tesfa. Tesfa's commands are in English, so keep an English choice.
+11. **Speaking speed** – move the slider and tap **Test voice**.
+12. **Voice options** – three parts:
+    - **How Tesfa listens**: **Standard** (the phone's normal speech service) or **Enhanced** (Google's recognizer, offline pack, waits longer for slow speakers). Use **Tools → Voice check** to see which one hears the user better.
     - **Tesfa's speaking voice**: the phone's default voice or one of the installed voices for the user's language. Tap one to hear it. **Get more voices** opens Android's text-to-speech settings.
     - **Offline voice**: **Download offline English**, used by Enhanced listening when there is no internet.
-12. **My library** – audio folders on the phone (see below).
-13. **Google Drive library** – a library you keep up to date from far away (see below).
-14. **Online listening** – holy book, news and radio (see below).
+13. **Buttons and alerts** – what each button does, by situation, with a switch for each:
+    - *Phone idle*: hold volume down to talk to Tesfa; hold volume up to hear the time and battery.
+    - *A call is ringing*: volume up answers, volume down declines. (Off: the volume keys only silence the ringer, as on any phone.)
+    - *During a call*: hold volume down to hang up.
+    - *Sounds and spoken alerts*: the **wake-up sound** and "Tesfa is ready" when the screen is turned on, **battery reminders**, and **loud beeps** (as loud as the voice). **Play the sound code** plays every sound with its name.
+    - The **power button** cannot be changed by any app: it turns the screen off and on, and holding it opens Android's power menu.
 
-**Tools**: **Audio test** (microphone and voice check), **Phone cleanup** (remove or turn off apps the user does not need), **Leave Tesfa**, and **Problem report**.
+**4. Listening**
+
+14. **My library** – audio folders on the phone (see below).
+15. **Google Drive library** – a library you keep up to date from far away (see below).
+16. **Online listening** – holy book, news and radio (see below).
+
+**Tools**: **Audio test** (does the microphone work at all), **Voice check** (see B6a), **Phone cleanup** (remove or turn off apps the user does not need), **Leave Tesfa**, **Feedback** (see B9) and **Problem report**.
 
 Each page has **‹ Helper setup** at the top and **Done** at the bottom; what you typed is kept. When you are finished, tap **Done, back to Tesfa**. The phone greets the user.
 
@@ -331,7 +384,23 @@ Do these checks with the user:
 7. Say "Wi-Fi", then ask a question such as "What is Lalibela?".
 8. Say "Read John chapter 3"; tap and say "next chapter", "next book", "pause", "continue". Ring the phone while it plays.
 
+9. Hold volume up: the time and battery are said. Press power off and on: the wake-up notes and "Tesfa is ready".
+10. Say "My contacts", swipe a few names, tap twice to call one.
+
 The full list of checks is in [TEST_PLAN.md](TEST_PLAN.md).
+
+### B6a. Voice check – when Tesfa mishears
+
+Helper setup → Tools → **Voice check** shows exactly what the phone hears, without calling or sending anything.
+
+1. Tap **Tap and speak**, wait for the bloop, and say a command, for example "call" and a name.
+2. The page shows which speech service listened, its guesses (best first, with how sure it was), and what Tesfa would do: for example *"call: Ben Tesfaye, straight away"* or *"but asks first"*.
+3. Below, **Last things heard** lists what the user said on the Tesfa screen recently, with every guess. The last ten are also in the Problem report.
+
+If a name is often wrong:
+- Try it on both **Standard** and **Enhanced** listening (Voice options) and keep the better one.
+- Save the contact with a spelling the phone knows, or add a nickname ("Dad", "Sister Almaz").
+- Speak right after the bloop, not before, about 20–30 cm from the phone.
 
 ### B7. Adding a language (for example Amharic)
 
@@ -346,7 +415,9 @@ The full list of checks is in [TEST_PLAN.md](TEST_PLAN.md).
 | Problem | Fix |
 |---|---|
 | "Speech recognition is not available" | Install or update the Google app; set it as the default voice input service. |
-| Volume key service turns itself off | Turn it on again in Accessibility; remove battery optimisation for Tesfa Phone. |
+| Volume key service turns itself off, or holding volume down only lowers the volume | Helper setup shows "Android stopped it" on Volume keys. Turn it off and on in Accessibility, and do **Keep Tesfa running** (on Xiaomi also Autostart and Battery saver → No restrictions). |
+| The beeps are too quiet | Buttons and alerts → **Loud beeps** on; the beeps then follow the voice's volume: press volume up, or say "louder". |
+| Tesfa mishears names | Use Tools → **Voice check** (B6a). |
 | Caller name not announced | Check Call log and Contacts permissions are allowed. |
 | Holding volume down does nothing with the screen off | Some phones do not pass keys to the service when the screen is off. Tell the user to press power first. |
 | "Wi-Fi" does not say the network name | Turn location on and allow the Location permission. |
