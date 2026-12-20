@@ -117,6 +117,7 @@ Android System WebView.
 | WA-12 | "Messenger call <name>" shall explain that Messenger calls cannot be started, and call on WhatsApp instead if possible, otherwise offer a phone call. |
 | WA-13 | Notifications from all other apps shall be ignored. |
 | WA-14 | Helper options: announce messages, read text, auto-send, plain "call" prefers WhatsApp. |
+| WA-15 | Every plain call by name to a person ticked in "Choose who to call on WhatsApp" (or to anyone, with "plain call uses WhatsApp") shall be a WhatsApp voice call: "call Mike", "call" then "Mike", a name confirmed by "yes" or two taps, and "call" in the contact list. Drawn speed dial numbers stay phone calls. With no internet, or with no WhatsApp entry for a ticked person in the contacts, Tesfa shall say why and make a phone call. |
 | CL-01 | The helper screen shall list all launchable apps with a KEEP mark and reason for apps Tesfa relies on. |
 | CL-02 | Tapping an app shall offer Android's Uninstall screen (non-system apps) and the App info page (all apps). |
 | CL-03 | A walk-through shall offer every enabled app not marked KEEP in turn, with Skip and Stop, skipping apps already removed or disabled. |
@@ -153,6 +154,7 @@ The same cases, with step-by-step instructions (what to press, what to say, what
 | T-WA-17 | Receive an email or other app notification. | Nothing is said. |
 | T-WA-18 | Turn off "read the message text". Repeat T-WA-06. | Only "New WhatsApp message from Mike". |
 | T-WA-19 | Turn on "call uses WhatsApp". Say "call Mike". | WhatsApp call. "Call <non-WhatsApp contact>" makes a phone call. With no internet, a phone call (WhatsApp cannot connect). |
+| T-WA-20 | Tick Mike. Say "call", then "Mike"; say a name that sounds like Mike and confirm; call Mike from the contact list. | A WhatsApp call each time. With WhatsApp contact sync off: "I cannot find Mike on WhatsApp, so I am calling on the phone." |
 | T-CL-01 | Open the cleanup list. | All apps listed; Tesfa, WhatsApp, Messenger, Phone, Messages, Google, Settings, Play Store marked KEEP. |
 | T-CL-02 | Tap an added app → Uninstall. | Android's uninstall dialog; after OK the app disappears from the list. |
 | T-CL-03 | Tap a built-in app → Open App info → Disable. | App disabled; shown as already disabled or gone. |
